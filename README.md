@@ -10,6 +10,12 @@ Neonowe rybki pływają po pulpicie i między monitorami. Najedź na rybkę, że
 
 **Pierwsze wyzwanie** · Spróbuj szybko najechać na trzy różne rybki. Jeśli trzy bębny będą się kręcić choć przez chwilę naraz, zdobędziesz Wiśniową Iskrę. Zobacz postęp w **Mystery → Bębny**.
 
+## Co się zmieniło
+
+- Cała ławica pojawia się na głównym ekranie. Potem rybki same przepływają przez wspólne krawędzie na sąsiednie monitory. Na jednym ekranie jest osiem rybek, na trzech jest ich dziesięć.
+- Na bocznych ekranach rybki poruszają się w obrębie nieruchomych, przezroczystych warstw. Przed przejściem na mniejszy ekran łagodnie zwalniają.
+- Głośność startu, przycisków, powiadomień i wygranych BIG WIN wynosi 50%.
+
 ## Nowa gra
 
 Przy pierwszym uruchomieniu zaczynasz z własną ławicą. Pierwsze odkrycia to rybki, które właśnie pojawiły się na pulpicie. Każdy profil Windows zapisuje postępy lokalnie w `%APPDATA%\ATLAS`. Przy kolejnym uruchomieniu wrócisz do swojej kolekcji. Zapisy starszych wydań w folderze NeonAkwarium pozostają oddzielne.
