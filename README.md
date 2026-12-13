@@ -1,19 +1,17 @@
 # ATLAS
 
-Neonowe rybki pływają po pulpicie i między monitorami. Najedź kursorem na rybkę, żeby zrobiła **PUFF!** i ustąpiła miejsca kolejnej. W Atlasie czeka **1 000 022 kart**, w tym 777 rybek Supreme i ukryte wyzwania Mystery.
+Neonowe rybki pływają po pulpicie i między monitorami. Najedź na rybkę, żeby zrobiła **PUFF!** i ustąpiła miejsca kolejnej. W kolekcji czeka **1 000 022 kart**, w tym 777 rybek Supreme i specjalne wyzwania Mystery.
 
-## [Pobierz ATLAS 13.8 na Windows 10 i 11 x64 (ZIP, 1,94 MB)](https://raw.githubusercontent.com/paweljaremko123-bot/quiz-game/main/ATLAS-13.8.zip)
+## [Pobierz ATLAS na Windows 10 i 11 x64 (ZIP, 75,14 MB)](https://raw.githubusercontent.com/paweljaremko123-bot/quiz-game/main/ATLAS.zip)
 
-1. Rozpakuj całe archiwum ZIP.
-2. Otwórz folder `ATLAS-13.8-Windows` i uruchom **ATLAS.exe**. Gra działa bez instalacji.
-3. Kliknij książkę w prawym górnym rogu głównego ekranu, żeby zobaczyć odkryte rybki. Ikona pada blokuje wpływanie rybek na wybrany monitor. Przycisk **×** na pulpicie zamyka grę.
+1. Zamknij poprzednią kopię, jeśli jest uruchomiona. Wypakuj cały plik **ATLAS.zip**.
+2. Otwórz folder **ATLAS** i uruchom **ATLAS.exe**. Gra działa bez instalacji.
+3. Kliknij książkę na pasku, żeby zobaczyć kolekcję. Ikona pada blokuje wpływanie rybek na wybrany ekran. Przycisk **×** zamyka grę.
 
 **Pierwsze wyzwanie** · Spróbuj szybko najechać na trzy różne rybki. Jeśli trzy bębny będą się kręcić choć przez chwilę naraz, zdobędziesz Wiśniową Iskrę. Zobacz postęp w **Mystery → Bębny**.
 
-<p align="center"><img src="atlas.png" alt="Atlas z pięcioma obracającymi się bębnami i trzema zdobytymi kartami Mystery" width="510"></p>
+## Nowa gra
 
-## Zapisy i aktualizacje
+Przy pierwszym uruchomieniu zaczynasz z własną ławicą. Pierwsze odkrycia to rybki, które właśnie pojawiły się na pulpicie. Każdy profil Windows zapisuje postępy lokalnie w `%APPDATA%\ATLAS`. Przy kolejnym uruchomieniu wrócisz do swojej kolekcji. Zapisy starszych wydań w folderze NeonAkwarium pozostają oddzielne.
 
-Gra zapisuje Twoją kolekcję lokalnie w `%APPDATA%\NeonAkwarium`. Przed aktualizacją zamknij poprzednią wersję. Po pierwszym uruchomieniu wersja 13.8 automatycznie przenosi postępy z wersji 13.7 i zachowuje poprzedni plik.
-
-Pełną instrukcję znajdziesz w `START.txt` w paczce. [Wydanie i suma kontrolna SHA-256](https://github.com/paweljaremko123-bot/quiz-game/releases/tag/v13.8)
+Pełną instrukcję znajdziesz w pliku **START.txt** w pobranej paczce. [Sumy kontrolne SHA-256](SHA256SUMS.txt)
