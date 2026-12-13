@@ -2,11 +2,19 @@
 
 Neonowe rybki pływają po pulpicie i między monitorami. Najedź na rybkę, żeby zrobiła **PUFF!** i ustąpiła miejsca kolejnej. W kolekcji czeka **1 000 022 kart**, w tym 777 rybek Supreme i specjalne wyzwania Mystery.
 
-## [Pobierz ATLAS na Windows 10 i 11 x64 (ZIP, 555,7 MB)](https://github.com/paweljaremko123-bot/quiz-game/archive/refs/tags/v14.8.5.zip)
+## Pobieranie
 
-1. Zamknij poprzednią kopię ATLAS przyciskiem **×**.
-2. Kliknij pobrany ZIP prawym przyciskiem myszy i wybierz **Wyodrębnij wszystkie**.
-3. Otwórz folder **quiz-game-14.8.5** i uruchom **ATLAS.exe**. Zostaw folder **Rewersy** obok pliku **ATLAS.exe**. Gra działa bez instalacji.
+[Pobierz aktualizację z wersji 14.8.5 (ZIP, 7,36 MB)](https://codeload.github.com/paweljaremko123-bot/quiz-game/zip/refs/tags/ATLAS-update-14.8.6)
+
+[Pobierz całą grę na Windows 10 i 11 x64 (ZIP, 555,7 MB)](https://codeload.github.com/paweljaremko123-bot/quiz-game/zip/refs/tags/v14.8.6)
+
+**Aktualizacja z 14.8.5** — zamknij grę, wypakuj mały ZIP i zastąp pliki **ATLAS.exe** i **START.txt** w dotychczasowym folderze gry. Zachowaj folder **Rewersy** i własny plik **Mystery.txt**.
+
+**Pierwsze uruchomienie lub starsza wersja** — wypakuj cały duży ZIP, otwórz folder **quiz-game-14.8.6** i uruchom **ATLAS.exe**. Zostaw folder **Rewersy** obok pliku gry.
+
+Gdy otworzy się pusta karta, sprawdź pobieranie skrótem **Ctrl+J**. Jeśli pliku tam nie ma, skopiuj adres linku do paska adresu w Edge lub Chrome.
+
+Po każdym zwykłym **PUFF** masz **1% szans na rybkę z flagą**. Każde losowanie jest niezależne. Do zebrania kompletu 197 flag gra nadal losuje wyłącznie nowe kraje.
 
 Kliknij książkę na pasku, żeby zobaczyć kolekcję. Ikona pada blokuje wpływanie rybek na wybrany ekran. Przycisk **×** zamyka grę.
 
@@ -28,4 +36,4 @@ Pełną instrukcję znajdziesz w pliku **START.txt** w paczce. Użyj [najnowszeg
 
 SHA-256 pliku `ATLAS.exe`
 
-`aee1cd837dd8402a97f93eed4f7eb81135152112aa2e303acdcab5bd317ed222`
+`f85e1dff59f64d2c6d53538ec7f3245ba9a2aa93785d7d04f31642a0d2ed77b5`
