@@ -181,9 +181,9 @@ Do odkrycia jest 197 rybek z flagami. W układzie „Kraje A–Z” znajdziesz
 je alfabetycznie według polskich nazw krajów. Zestaw obejmuje 193 państwa
 członkowskie ONZ oraz Watykan, Palestynę, Tajwan i Kosowo.
 
-• Przy każdym zwykłym przywołaniu rybki po PUFF masz 2% szans na flagę.
-  To 1 na 50 w każdym losowaniu. Nawet po 49 próbach bez flagi szansa
-  w kolejnej próbie nadal wynosi 2%.
+• Przy każdym zwykłym przywołaniu rybki po PUFF masz 1% szans na flagę.
+  To 1 na 100 w każdym losowaniu. Nawet po 99 próbach bez flagi szansa
+  w kolejnej próbie nadal wynosi 1%.
 • Gdy trafisz flagę, gra wybierze jeden z krajów, których jeszcze
   nie masz. Powiadomienie Mystery pokaże rybkę i jej flagę.
 • Po zebraniu wszystkich 197 flag rybki z tej serii mogą wracać.

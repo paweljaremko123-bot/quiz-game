@@ -2,8 +2,8 @@
 #
 # Wbudowane rybki pojawiają się w grze bez wpisów w tym pliku.
 # Mystery → Flagi obejmuje 197 krajów według polskich nazw w kolejności
-# alfabetycznej. Przy każdym zwykłym przywołaniu po PUFF masz 2% szans
-# na flagę (1 na 50). Po 50 próbach wciąż możesz nie trafić żadnej.
+# alfabetycznej. Przy każdym zwykłym przywołaniu po PUFF masz 1% szans
+# na flagę (1 na 100). Po 100 próbach wciąż możesz nie trafić żadnej.
 # Do kompletu każda wylosowana flaga jest nowa. Potem możliwe są powroty.
 # Gra nigdy nie wyświetla dwóch identycznych rybek naraz w ławicy.
 # Wczytanie zapisu, zmiana monitorów i specjalne nagrody, także za
