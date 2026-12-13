@@ -1,0 +1,572 @@
+﻿ATLAS
+Windows 10 i 11  •  x64
+
+NOWA GRA
+Jeżeli grasz od wersji 14.8.3, Twoja nowa kolekcja zostaje zachowana.
+Przy przejściu ze starszej wersji powstaje osobna kolekcja.
+Stary zapis pozostaje w %APPDATA%\ATLAS i działa ze starszą wersją.
+Przy kolejnym uruchomieniu wrócisz do nowej kolekcji.
+Pierwsze odkrycia to rybki
+z Twojej początkowej ławicy. Od tej chwili gra zapisuje postępy automatycznie.
+
+SZYBKI START
+1. Zamknij poprzednią wersję przyciskiem × i wypakuj cały plik ATLAS.zip.
+2. Uruchom ATLAS.exe. Grafiki i dźwięki są wbudowane w program.
+3. Najedź na rybkę. PUFF! Po około sekundzie w innym miejscu pojawi się
+   inna rybka. Możesz od razu najechać na nią ponownie.
+
+PUFF działa też wtedy, gdy rybka płynie przed otwartym Atlasem.
+Portret na karcie nadal otwiera się kliknięciem. Obszar trafienia
+sięga o 2 piksele dalej z każdej strony przy skali Windows 100%.
+Gra uwzględnia też krótki ruch myszy między klatkami.
+
+Rybki pojawiają się kolejno na głównym ekranie Windows. Pływają nad
+tapetą i zwykłymi oknami. Przez rybki, bąbelki, dym, fiolkę i powiadomienia
+możesz klikać, przeciągać i przewijać. Kliknięcia przyjmują przyciski
+nakładki i otwarte okno Atlasu.
+
+MONITORY
+• Na jednym ekranie pływa osiem rybek. Każdy dodatkowy monitor
+  zwiększa ławicę o jedną rybkę. Gdy monitory mają wspólną krawędź,
+  rybki z głównego ekranu same mogą przepłynąć na sąsiednie.
+• Na mniejszych bocznych ekranach rybki płyną spokojniej. Zmiana
+  tempa zaczyna się przed przekroczeniem krawędzi.
+
+GŁOŚNOŚĆ
+• Wszystkie efekty gry mają 45% głośności oryginalnych nagrań.
+• Dźwięk startowy rozbrzmiewa tylko raz przy uruchomieniu.
+  Otwarcie książki Atlasu nie powtarza tego efektu.
+
+REWERSY KART
+• Wybierz Supreme lub Mystery. Kliknij zakrytą kartę, żeby obejrzeć
+  duży rewers. Przy odkrytej rybce kliknij „Obróć kartę”.
+• W dużym widoku gra najpierw pokazuje podgląd, a po chwili
+  wyświetla dokładny rysunek. Oblicza go w tle na komputerze.
+• Pierwsze sześć kart Supreme zachowuje oryginalne grafiki.
+  Pozostałe 771 kart ma nowe ilustracje.
+
+NOWOŚCI W 14.8
+• Gra dopasowuje wielkość rybek do skali Windows po przekroczeniu
+  granicy ekranu.
+• 777 rewersów Supreme ma kasynowe ilustracje. Karty Mystery pokazują
+  motyw danej serii, od klepsydr i kompasów po flagi 197 państw.
+  Na złocie i kamieniach pojawiają się krótkie refleksy.
+• StatTrak AFK ma klepsydrę w złotej oprawie. Po 5 PUFF w jednej serii
+  tło zmienia się z fioletowego na turkusowe. Po 10 pojawia się korona.
+  Licznik PUFF pokazuje sumę ze wszystkich sesji, a „Seria” wynik bieżący.
+
+DŹWIĘKI
+• Każdy BIG WIN w Atlasie uruchamia jedno z trzech nagrań. Wygrane mają
+  własną kolejność 1 → 2 → 3 → 1. Pierwsza wygrana po uruchomieniu gry
+  odtwarza dźwięk 1. Ponowne otwarcie Atlasu podczas tej samej wygranej
+  nie odtwarza jej dźwięku drugi raz.
+• Każde wysuwane powiadomienie o rybce, również odtworzone z Atlasu,
+  gra kolejny dźwięk w kolejności 1 → 2 → 3 → 1. Po uruchomieniu
+  programu kolejność zaczyna się od 1. PUFF i zegar AFK są ciche.
+• Przyciski Atlasu i paska mają wspólny dźwięk kliknięcia. Usłyszysz go
+  też przy zamykaniu gry. Samo przeciąganie paska i okna jest ciche.
+• Głośność ATLAS-u możesz zmieniać w mikserze głośności Windows.
+  Bez dostępnego urządzenia audio gra działa dalej.
+
+NOWOŚCI W 14.5
+Rybki wykonują łagodniejsze triki. Ciało, płetwy, poświata i unik
+korzystają ze wspólnego zegara ruchu. Gra wyrównuje drobne wahania
+czasu klatek także na bocznych ekranach.
+
+Nad rybką zobaczysz klejnot jej tieru w ciemnej oprawie ze złotym
+rantem. Klejnot pojawia się razem z nową rybką po PUFF.
+Automat obok napisu ATLAS sam losuje trzy symbole. Na każdym bębnie
+jest osiem symboli, każdy występuje w czterech z 32 pozycji.
+Szansa na trzy takie same symbole wynosi 1 na 64, a na 777 wynosi
+1 na 512. Poprzednie wyniki nie wpływają na następne losowanie.
+Przy trafieniu trójki zapalają się lampki i przez pięć sekund
+spadają złote monety. To dekoracja, nie zmienia stanu kolekcji.
+
+Duże strzałki u dołu przewijają karty. Nieaktywna strzałka przygasa.
+Kryształy nad rybkami i przy licznikach pokazują tier. Obracają się
+w różnych odstępach czasu. Szmaragd przy pasku odkryć ma własny szlif.
+Na rewersach łatwiej zobaczyć godło lub flagę. Podpowiedzi Mystery
+zachowują kształt chmurki, a wokół tekstu jest więcej wolnego miejsca.
+
+Pływanie jest spokojniejsze. Płetwy mają jeden ruchomy obrys.
+Gra mierzy czas między klatkami i wykrywa odświeżanie ekranów.
+Dostosowuje rytm do najszybszego monitora w zakresie 60–240 Hz.
+Rzeczywista płynność zależy od komputera i monitorów.
+
+14.1 • OKNO ATLASU
+Złap nagłówek Atlasu i przeciągnij go myszką. Możesz puścić go także
+w prawym dolnym rogu ekranu, pod powiadomieniem i licznikiem AFK.
+Możesz wysunąć część okna poza ekran. Fragment nagłówka zostanie
+w zasięgu kursora. Jeśli przeciągniesz Atlas na monitor o innej skali,
+gra dopasuje rozmiar po puszczeniu przycisku myszy.
+
+SYLWETKI I ROZMIARY RYBEK
+Tier rybki rozpoznasz po jej sylwetce i ruchu płetw. Nad rybkami nie ma
+napisów. Rybki od Common do Legendary występują we wszystkich kolorach i
+mienią się podczas pływania.
+
+Przy skali Windows 100% długość rybek na pulpicie wynosi nominalnie od 46
+do 64 px. Każdy kolejny tier dodaje 6% dawnej długości bazowej.
+Perspektywa tylko nieznacznie zmienia widoczny rozmiar rybki. W Atlasie
+gra dopasowuje portret do miejsca na karcie.
+PUFF działa również na nowych płetwach. Iskry i poświata poza rybką
+nie powiększają obszaru trafienia.
+
+    Tier         Długość    Jak rozpoznać rybkę
+    Common       106%       Zaokrąglony ogon
+    Uncommon     112%       Płetwa w kształcie liścia
+    Rare         118%       Rozwidlony ogon jak u jaskółki
+    Epic         124%       Płetwy w kształcie skrzydeł motyla
+    Mythic       130%       Płetwy przypominające płomienie
+    Legendary    136%       Wachlarz pawich piór
+    Mystery      142%       Własne motywy i falująca świetlna plecionka
+    Supreme      148%       Lodowe kryształy
+
+RUCHOMY PASEK I UNIKI
+Przytrzymaj lewy przycisk myszy na ×, książce albo padzie w pasku.
+Przeciągnij pasek w dowolne miejsce na tym lub innym monitorze i puść.
+Po ponownym uruchomieniu gry pasek będzie w tym samym miejscu.
+Jeśli odłączysz monitor, pasek tymczasowo trafi na ekran główny.
+Gdy podłączysz monitor ponownie, pasek wróci.
+
+Każdy ekran ma jeden pad. Gdy przeniesiesz pasek na lewy monitor,
+lewy pad dołączy do paska, a na poprzednim ekranie pad wróci do prawego
+górnego rogu. Blokady pozostaną na swoich ekranach do końca sesji.
+Książka otwiera Atlas na ekranie z paskiem. Powiadomienia i StatTrak AFK
+zostają na głównym monitorze. Fiolka przepuszcza kliknięcia i przewijanie.
+
+Gdy zbliżasz kursor, rybki Legendary robią krótki unik. Rybki Mystery
+wykonują go szybciej, a Supreme najszybciej. Jeśli zostawisz kursor w
+bezruchu, rybki nadal mogą na niego wpłynąć i zwiększyć wynik AFK.
+
+MYSTERY → BĘBNY
+Najedź szybko na kilka różnych rybek. Każdy PUFF uruchamia bęben
+w polu danej rybki u góry Atlasu. Jeśli choć przez chwilę obracają się
+naraz co najmniej trzy bębny, zdobędziesz pierwszą kartę serii.
+
+    I     3 bębny     Wiśniowa Iskra
+    II    4 bębny     Szczęśliwy Listek
+    III   5 bębnów    Gwiezdny Zwrot
+    IV    6 bębnów    Diamentowa Fala
+    V     7 bębnów    Złota Siódemka
+    VI    8 bębnów    Ósemka Bez Końca
+    VII   9 bębnów    Królowa Jackpotu
+    VIII 10 bębnów    Niebiański Faraon
+
+Liczy się wspólna chwila obrotu. Bębny mogą ruszyć w różnym czasie
+i pokazywać różne symbole. Każde pole liczy się raz, aż do końca
+ostatnich 90 ms obrotu. Jeśli trzeci bęben ruszy po zatrzymaniu
+pierwszego, te trzy obroty nie dadzą nagrody.
+
+Gra zlicza bębny ze wszystkich monitorów, także przy zamkniętym Atlasie.
+Pierwszy próg to 3 bębny, a ostatni odpowiada liczbie aktywnych rybek.
+
+    1 ekran       8 rybek     6 kart     I–VI
+    2 ekrany      9 rybek     7 kart     I–VII
+    3 ekrany     10 rybek     8 kart     I–VIII
+
+Każdy kolejny ekran rozszerzonego pulpitu dodaje jedną rybkę i jeden
+próg. Powyżej VIII gra tworzy kolejne rybki z tej serii. Po odłączeniu
+monitora zachowujesz odkryte karty. Znikają tylko zakryte karty progów,
+których nie da się już osiągnąć. Wrócą po podłączeniu odpowiedniej
+liczby ekranów.
+
+W jednej serii możesz odkryć kilka kart. Nagrodę za każdy próg dostaniesz
+tylko raz. Odkryta rybka może później wrócić w zwykłym losowaniu.
+Kliknij „Mystery”, a potem „Bębny” tuż za przyciskiem „Flagi”,
+żeby sprawdzić postęp.
+
+SERIA Z WERSJI 13.7 • MYSTERY → FLAGI
+Kliknij książkę na pasku, potem „Mystery” i „Flagi”.
+Do odkrycia jest 197 rybek z flagami. W układzie „Kraje A–Z” znajdziesz
+je alfabetycznie według polskich nazw krajów. Zestaw obejmuje 193 państwa
+członkowskie ONZ oraz Watykan, Palestynę, Tajwan i Kosowo.
+
+• Przy każdym zwykłym przywołaniu rybki po PUFF masz 2% szans na flagę.
+  To 1 na 50 w każdym losowaniu. Nawet po 49 próbach bez flagi szansa
+  w kolejnej próbie nadal wynosi 2%.
+• Gdy trafisz flagę, gra wybierze jeden z krajów, których jeszcze
+  nie masz. Powiadomienie Mystery pokaże rybkę i jej flagę.
+• Po zebraniu wszystkich 197 flag rybki z tej serii mogą wracać.
+  W ławicy nigdy nie pojawią się dwie takie same jednocześnie.
+• Wczytanie kolekcji, zmiana monitorów i przyznanie specjalnej nagrody,
+  również za bezruch kursora, nie uruchamiają losowania flagi.
+
+ZMIANA Z WERSJI 13.6
+StatTrak AFK ma pierwszeństwo w prawym dolnym rogu głównego ekranu.
+Powiadomienia o nagrodach przesuwają się nad licznik.
+
+ZMIANY Z WERSJI 13.5
+Kliknij książkę na pasku. W Atlasie łatwiej odczytasz nazwy,
+numery kart i liczniki wizyt. Ciemniejsze tło pod rybkami uwydatnia
+neonowe kontury. Kliknij odkrytą kartę, żeby obejrzeć większy portret.
+Jego ostrość i rozmiar dostosowują się do skali ekranu.
+Rybka szybciej pojawia się po zatrzymaniu bębna w Atlasie.
+Na pulpicie szybciej osiąga pełną jasność po losowaniu.
+
+W grupie „Wyzwania” możesz zdobyć trzy osobne karty za bezruch kursora.
+
+ŁAWICA I MONITORY
+Przy każdym uruchomieniu wszystkie rybki pojawiają się kolejno na głównym
+ekranie Windows. Potem mogą przepływać przez wspólne krawędzie ekranów.
+Na jednym monitorze ławica pozostaje w całości na nim. Wspólny start
+nie odblokowuje wyzwania „Wspólny Prąd”.
+
+Na jednym ekranie pływa 8 rybek. Każdy kolejny ekran rozszerzonego
+pulpitu dodaje jedną rybkę do wspólnej ławicy.
+
+    1 ekran       8 rybek           3 ekrany     10 rybek
+    2 ekrany      9 rybek           4 ekrany     11 rybek
+
+Gra reaguje na zmianę rozdzielczości, skali, położenia ekranów i monitora
+głównego w trakcie działania. Skopiowany obraz w trybie „Duplikuj” jest
+jednym pulpitem. Pad blokuje wpływanie i pojawianie się rybek na danym
+ekranie. Nie zmienia wielkości ławicy.
+
+Po odłączeniu monitora dodatkowa rybka trafia do rezerwy. Gra pamięta
+jej kartę i licznik wizyt. Jeśli ponownie podłączysz ekran, gra przywróci
+rybkę z rezerwy bez dodatkowej wizyty. Jeżeli w międzyczasie rybka wróci
+przez zwykłe losowanie, zwolni miejsce w rezerwie.
+
+U góry okna Atlasu zobaczysz do 12 aktualnie pływających rybek.
+Gdy jest ich więcej, zmieniaj strony strzałkami obok licznika odkryć.
+Dolna kolekcja zachowuje sześć kolumn.
+
+Zostaw Atlas otwarty i najedź na rybkę na pulpicie. Gdy wywołasz PUFF,
+w polu tej rybki u góry Atlasu zakręci się bęben. Po około 0,9 s w tym
+samym miejscu zobaczysz kolejną rybkę, o ile ma gdzie się pojawić.
+Rybka jest widoczna już w chwili zatrzymania bębna. Jeśli wszystkie
+ekrany są zablokowane, bęben kręci się do odblokowania jednego z nich.
+Symbole przesuwające się na bębnie nie dodają wizyt.
+
+MYSTERY • GRUPY KART
+Otwórz Atlas i kliknij licznik „Mystery”. Nad kartami znajdziesz osiem
+przycisków. Każdy pokazuje, ile kart z danej grupy udało Ci się odkryć.
+
+• „Całość” pokazuje wszystkie karty Mystery.
+• „Numery” to nagrody za początek, środek i koniec Atlasu.
+• „Ławica” zawiera osiem nagród za zgodny tier. Kolejno zobaczysz
+  Common, Uncommon, Rare, Epic, Mythic, Legendary, Mystery i Supreme.
+• „Wyzwania” obejmują trzy karty za bezruch kursora, „Wspólny Prąd”
+  i własne rybki z warunkiem czasowym dodane przez Mystery.txt.
+• „Rogi” grupują karty według monitorów. Dla każdego ekranu kolejność
+  to lewy górny, prawy górny, lewy dolny i prawy dolny róg.
+• „Korona” pokazuje strażników i króla od progu 5% do 100% kolekcji.
+• „Flagi” pokazują 197 krajów w kolejności alfabetycznej.
+• „Bębny” to rybki za jednoczesny obrót od 3 bębnów do tylu,
+  ile rybek pływa w aktywnej ławicy.
+
+Domyślny układ „Seriami” zachowuje miejsce każdej karty po odkryciu.
+Dla flag ten układ nazywa się „Kraje A–Z”. Kliknij przycisk kolejności,
+aby ustawić „Nr rosnąco”. Kliknij ponownie, żeby
+wrócić do kolejności w serii.
+
+MYSTERY • POCZĄTEK, ŚRODEK I KONIEC ATLASU
+Każdy numer rybki ma siedem cyfr. Odkrycie jednej z poniższych rybek
+daje dodatkową kartę Mystery. Numery możesz zdobywać w dowolnej kolejności.
+
+    #0000001    Pierwsza Iskra
+    #0500011    Serce Atlasu
+    #1000022    Ostatni Horyzont
+
+Liczy się numer na karcie. Jeśli rybka pojawiła się już w starszej
+wersji, gra przyzna nagrodę po wczytaniu kolekcji. Zachowasz obie
+karty i osobne liczniki wizyt.
+
+Żeby sprawdzić swoje numery, wybierz „Odkryte” i ustaw „Nr rosnąco”.
+
+MYSTERY • ZGODNA ŁAWICA
+Do zdobycia jest 8 nowych rybek Mystery, po jednej za każdy tier.
+Na trzech monitorach pływa łącznie 10 rybek. Jeśli w tej samej chwili
+wszystkie 10 będzie miało tier Rare, odkryjesz „Błękitne Echo”.
+Mogą pływać na różnych ekranach.
+
+1. Wybierz tier. Do wyboru masz Common, Uncommon, Rare, Epic, Mythic,
+   Legendary, Mystery i Supreme. Każdy daje inną kartę.
+2. Zostaw rybki wybranego tieru. Najedź kursorem na pozostałe, żeby
+   przez PUFF wymieniać je na kolejne.
+3. Zaczekaj, aż wszystkie pola ławicy się zapełnią i bębny się zatrzymają.
+   Jedna rybka zmieni się w nagrodę i zobaczysz powiadomienie.
+
+Liczą się rybki ze wszystkich monitorów i stron ławicy u góry Atlasu.
+Gra pomija rezerwę. Filtr na liście kart nie wpływa na wynik.
+
+Najedź na zakrytą kartę „Zgodnej Ławicy” w widoku Mystery, żeby poznać
+wymagany tier. Po odkryciu rybka może wracać w zwykłych losowaniach.
+Licznik na przycisku „Ławica” pokazuje, ile z ośmiu nagród już masz.
+
+MYSTERY • ROGI EKRANÓW
+Każdy monitor ma po jednej rybce Mystery na każdy z czterech rogów.
+Na jednym ekranie możesz więc odkryć 4 takie rybki, na trzech aż 12.
+
+1. Otwórz Atlas, kliknij licznik „Mystery” i wybierz „Rogi”.
+   Na zakrytej karcie znak zapytania otacza oprawa z podświetlonym
+   rogiem. Najedź na kartę, żeby sprawdzić, o który monitor chodzi.
+2. Upewnij się, że pad na tym ekranie jest wyłączony. Pozwól rybkom
+   pływać i trzymaj kursor z dala od wybranego rogu. Co jakiś czas
+   rybka sama podpłynie do obu krawędzi. W chwili dotknięcia rogu
+   przemieni się w przypisaną do niego rybkę i zobaczysz powiadomienie.
+3. Na przycisku „Rogi” nad kartami sprawdzisz postęp tej serii.
+
+Oznaczenie T1 odpowiada głównemu monitorowi. Pozostałe monitory gra
+numeruje od lewej do prawej, a przy tej samej lewej krawędzi od góry
+do dołu. Jeśli główny ekran stoi pośrodku, lewy ma T2, a prawy T3.
+Każdy róg każdego tieru ma osobną kartę. Samo ustawienie kursora w rogu,
+przejście na drugi monitor lub pojawienie się po PUFF nie odblokuje jej.
+
+Po odłączeniu monitora zachowujesz odkryte karty, ich numery i wizyty.
+Znane rybki z rogów mogą wracać w zwykłych losowaniach. Zakryte karty
+niedostępnych tierów znikają z listy. Gdy znów podłączysz odpowiednią
+liczbę monitorów, gra ponownie przydzieli miejsca brakującym kartom.
+
+FIOLKA • KROPLE I POSTĘP KOLEKCJI
+Najedź na rybkę na pulpicie. Gdy zniknie w chmurce PUFF, w fiolce pod
+padem od razu spadnie jedna neonowozielona kropla.
+Działa to także przy kolejnych wizytach tej samej rybki. Najedź szybko
+na kilka rybek, a zobaczysz kilka kropli spadających jednocześnie.
+Przy uderzeniu płyn rozpryskuje się i częściowo spływa po wewnętrznych
+ściankach. Samo pojawienie się kolejnej rybki nie dodaje drugiej kropli.
+
+Poziom płynu rośnie, gdy na pulpicie pojawi się rybka
+z dotąd zakrytej karty. Powroty i awanse pozostawiają go bez zmian.
+Każda kreska to 5% kolekcji. Gdy odkryjesz wszystkie 1 000 022 karty,
+płyn pozostanie zielony, a fiolkę ozdobią korona i złote obramowanie.
+
+Gra przelicza długość fiolki według DPI monitora z paskiem. Od dolnej
+krawędzi przycisku pada do dna fiolki powinno być 7 cm.
+Jeśli linijka pokazuje inną długość, otwórz Fiolka.txt obok programu.
+Przy domyślnym ustawieniu pomiar_mm=70 zmierz odległość bez poświaty.
+Wpisz wynik w milimetrach zamiast 70, zapisz plik i uruchom grę ponownie.
+
+KRÓLEWSKIE RYBKI MYSTERY
+• Co 5% kolekcji, od 5% do 95%, zdobywasz kolejnego z 19 strażników.
+• Król Aureon Wielki pojawi się po odkryciu wszystkich pozostałych
+  1 000 021 kart. Wśród nich jest „Wspólny Prąd”, do którego potrzebujesz
+  co najmniej dwóch monitorów. Wystarczy tier I. Król domyka 100%.
+
+Jedna z rybek z ławicy automatycznie przemieni się w zdobytą
+rybkę. Zobaczysz królewski efekt PUFF i specjalne powiadomienie. Karty
+strażników i króla znajdziesz w Atlasie pod „Mystery”. Po odkryciu
+królewskie rybki mogą wracać także w zwykłych losowaniach.
+
+Jeśli po wczytaniu kolekcji czeka kilka nagród, gra przyzna je po kolei,
+mniej więcej co 11 sekund. Pozostaw odblokowany przynajmniej jeden ekran.
+
+MYSTERY • TRZY KARTY ZA BEZRUCH KURSORA
+Otwórz Atlas i wybierz „Mystery”, a potem „Wyzwania”. W tej grupie
+znajdziesz trzy osobne rybki. Każdą możesz odkryć w tej samej serii.
+
+    I     Sekunda Ciszy       1 rybka
+    V     Echo Ciszy          5 rybek
+    X     Władca Ciszy       10 rybek
+
+1. Ustaw kursor tam, gdzie często pływają rybki, poza oknem Atlasu
+   i przyciskami nakładki. Możesz zamknąć Atlas.
+2. Nie ruszaj kursorem przez 60 sekund. Wcześniejsze spotkania z rybkami
+   nie liczą się do serii. Odliczanie trwa dalej.
+3. Po minucie nadal trzymaj kursor w tym samym miejscu. Za każdym razem,
+   gdy rybka sama wpłynie na kursor i zniknie w chmurce PUFF, wynik
+   wzrośnie o jeden. Między rybkami nie musisz czekać kolejnej minuty.
+
+Na zdobytej karcie widać zaliczony próg, np. „Zdobyto 1 / 1”.
+Otwarcie Atlasu po ruchu myszką nie zeruje tego wyniku. Bieżącą serię
+sprawdzisz w powiadomieniu AFK i na kartach, których jeszcze szukasz.
+
+STATTRAK AFK • ŁĄCZNA LICZBA PUFF
+Po 60 sekundach bezruchu panel „StatTrak AFK” wsuwa się od dołu
+w prawym dolnym rogu głównego monitora. Jeśli widzisz już powiadomienie
+o nagrodzie, licznik płynnie przesunie je w górę. Jeśli licznik pojawił
+się pierwszy, nowa nagroda od razu wyświetli się nad nim. Przez panel
+możesz klikać.
+
+Główna liczba to suma PUFF ze wszystkich sesji. Każda rybka, która sama
+wpłynie na kursor po pełnej minucie bezruchu, dodaje jeden punkt, także
+po dziesiątej rybce.
+
+Obok zobaczysz bieżącą serię, progi I, V i X oraz czas bezruchu (GG:MM:SS)
+łącznie z pierwszą minutą. Seria trwa bez limitu czasu.
+
+Ruch kursora natychmiast zeruje serię i czas. Łączny wynik i zdobyte karty
+zostają. Panel pokazuje ostatni wynik jeszcze przez 1,5 s, a potem płynnie
+znika w ciągu 0,35 s. Jeśli powiadomienie o nagrodzie jest nadal widoczne,
+wraca na dół. Zmiana położenia zachowuje pozostały czas wyświetlania.
+
+Napisy Mystery i podpowiedzi w dymkach mają ręcznie rysowane litery
+w stylu efektu PUFF.
+
+MYSTERY • JAK ODKRYĆ „WSPÓLNY PRĄD”
+Pozwól całej ławicy samodzielnie wpłynąć na ten sam ekran. Gdy ostatnia
+rybka dołączy do pozostałych, przemieni się we „Wspólny Prąd”.
+Zobaczysz wtedy specjalne powiadomienie.
+
+• Jeden monitor nie wystarczy do odkrycia tej rybki.
+• Na dwóch monitorach zdobędziesz tier I.
+• Na trzech lub więcej monitorach zdobędziesz tier II.
+
+Samo pojawienie się całej ławicy na jednym ekranie po uruchomieniu gry,
+zmianie układu monitorów lub PUFF nie wystarczy. Po PUFF nowa rybka musi
+najpierw sama przepłynąć na inny ekran. Jeśli użyjesz pada, odblokuj
+wszystkie ekrany i poczekaj, aż każda rybka znów swobodnie przekroczy
+granicę między monitorami. (Pad? Rybki znają ten numer!)
+
+Oba tiery należą do jednej karty. Aby awansować z I na II, powtórz
+spotkanie na co najmniej trzech monitorach. Karta zachowa najwyższy
+zdobyty tier. Gdy „Wspólny Prąd” opuści ławicę, może wrócić przy
+kolejnym takim spotkaniu.
+
+ATLAS • SZMARAGDOWE KASYNO
+Kliknij książkę pod czerwonym ×. Wielkość okna zależy od obszaru
+roboczego i ustawień Windows. Bębny obok napisu ATLAS obracają się
+co jakiś czas. Przy trzech takich samych symbolach zapala się BIG WIN.
+To dekoracja. Na wyzwania Mystery liczą się bębny w polach ławicy.
+
+STATTRAK • HISTORIA OTWARĆ
+Kliknij StatTrak nad kolekcją, żeby sprawdzić liczbę otwarć Atlasu,
+odkrycia, wizyty oraz ostatnie rybki. Każde otwarcie książki
+zwiększa licznik o jeden.
+
+KOLEKCJA I WIZYTY
+U góry Atlasu zobaczysz bieżącą ławicę. Niżej znajdziesz 1 000 022 karty.
+Znak zapytania oznacza rybkę, której jeszcze nie było na Twoim pulpicie.
+
+• Przewijaj kółkiem myszy, suwakiem po prawej lub strzałkami na dole.
+• „Odkryte” pokazuje Twoją kolekcję. Kliknij kolorowy licznik tieru,
+  aby wyświetlić rybki tej klasy. „Wszystkie” przywraca cały katalog.
+• W Mystery karty są domyślnie ułożone seriami. W Supreme przy ustawieniu
+  „Najnowsze” najpierw zobaczysz odkryte karty, a za nimi rewersy.
+• Kliknij „Najnowsze” lub „Seriami”, żeby posortować karty według numeru.
+  Kliknięcie „Nr rosnąco” przywraca domyślny układ danego widoku.
+• Trzy ostatnie liczniki to Legendary, Mystery i Supreme. Kliknij zakrytą
+  kartę Mystery lub Supreme, żeby obejrzeć jej rewers w powiększeniu.
+• Kliknij rybkę w ławicy albo odkrytą kartę, by ją powiększyć.
+  W przypadku Mystery lub Supreme kliknięcie dużej karty albo przycisku
+  „Obróć kartę” od razu pokaże drugą stronę. Kliknij ponownie, by wrócić
+  do rybki. „Wróć do kolekcji” przenosi Cię do listy.
+• Przeciągnij nagłówek listy, by przesunąć Atlas. Przycisk × w oknie
+  zamyka tylko Atlas. Przy zamknięciu gra zapamięta położenie okna,
+  filtr, grupę Mystery i miejsce na liście. Po zmianie rozdzielczości
+  lub odłączeniu ekranu gra dopasuje okno do monitora z paskiem.
+
+Pomarańczowy licznik na karcie rybki ma pięć cyfr. Po 10 000 wizyt
+nadal pokazuje 10000. Gra zapisuje każdą kolejną wizytę i dolicza ją
+do pełnej sumy „WIZYTY” nad kolekcją.
+Złoty błysk obiega ramkę „StatTrak” w 3,8 s, a „WIZYTY” w 6,1 s.
+Każdy startuje z innego miejsca. StatTrak zachowuje pełną liczbę
+otwarć Atlasu.
+
+Pierwsze odkrycie daje jedną wizytę. Każdy powrót rybki dodaje następną.
+W ławicy nie zobaczysz dwóch rybek o tym samym numerze naraz.
+Zmiana monitora, otwarcie karty i ponowne uruchomienie
+z zapisaną ławicą nie zwiększają liczby wizyt.
+
+POWIADOMIENIA • SUPREME I MYSTERY
+Każda z 777 kart Supreme ma teraz własny symbol na środku rewersu.
+Kliknij licznik „Supreme” i otwórz zakrytą kartę, żeby obejrzeć symbol
+w powiększeniu. Na odkrytej karcie wybierz „Obróć kartę”. Wszystkie
+numery i dotychczasowe wizyty tych rybek zostają zachowane.
+
+Za każdym razem, gdy wylosujesz Supreme lub spotkasz Mystery, zobaczysz
+powiadomienie przez 10 sekund. Dotyczy to także kolejnych wizyt. Wszystkie
+powiadomienia, również powtórki, pojawiają się w osobnym okienku w prawym
+dolnym rogu głównego monitora. Gdy StatTrak AFK jest widoczny, nagroda
+pojawia się nad nim. Powiadomienia nie przesuwają Atlasu. Możesz przez nie
+klikać. Kolejne komunikaty wyświetlają się po kolei.
+
+Aby obejrzeć powiadomienie jeszcze raz, w Atlasie kliknij licznik Supreme
+lub Mystery, otwórz odkrytą kartę i wybierz „Pokaż powiadomienie”.
+Powtórka nie dodaje wizyty. Wczytanie zapisanej ławicy również nie
+wywołuje powiadomienia.
+
+WŁASNE RYBKI MYSTERY
+W Atlasie są 232 stałe karty Mystery. To 197 flag, trzy nagrody za numery
+rybek, trzy za bezruch kursora, „Wspólny Prąd”, 8 rybek „Zgodnej Ławicy”,
+19 strażników i król. Liczba kart w grupach „Rogi” i „Bębny” zależy
+od układu monitorów. Przy trzech ekranach zaczynasz z 252 kartami Mystery
+(232 stałe, 12 za rogi i 8 za bębny).
+
+Możesz dodać do 254 własnych kart czasowych. Liczba podłączonych
+ekranów nie zmniejsza tego limitu.
+Zamknij program i otwórz w Notatniku Mystery.txt obok ATLAS.exe.
+Usuń # sprzed przykładu lub wpisz w osobnym wierszu czas w sekundach,
+znak | i nazwę rybki. Oto przykład dla dwóch minut.
+
+120|Szept Północy
+
+Zapisz plik w UTF-8 i uruchom program. Podaj od 1 do 86400 sekund
+i unikatową nazwę do 24 znaków. Własne rybki mają osobny warunek
+czasowy. Przed kolejną próbą zdobycia takiej rybki porusz kursorem.
+Gra dodaje te karty na stałe. Usunięcie wiersza lub zmiana czasu przy
+tej samej nazwie pozostawi istniejącą kartę bez zmian.
+
+Gdy rybka sama wpłynie na nieruchomy kursor, gra sprawdzi warunki
+Twoich kart czasowych. Pominie rybki z obecnej ławicy oraz te, na które
+czekasz zbyt krótko. Z pozostałych wybierze pierwszą nieodkrytą
+w kolejności dodania. Jeśli wszystkie pasujące rybki już znasz, wróci ta
+z najdłuższym wymaganym czasem bezruchu.
+
+RUCH I EFEKTY PUFF
+Na pulpicie rybki mają wspólną pulę 1020 trików. W trakcie sesji każdy
+ruch zostaje wylosowany raz, zanim pula zostanie ponownie przetasowana.
+
+Dym jest biały, a poświata ma kolor rybki. Tęczowe rybki mają ruchomą
+tęczową poświatę. Rozmiar chmurki i czas całego efektu zależą od tieru.
+
+Common       100%   0,72 s   Biały dym z poświatą
+Uncommon     105%   0,78 s   Opalizujące bąbelki
+Rare         110%   0,85 s   Spadające gwiazdy ze smugami
+Epic         115%   0,96 s   Dwie orbity magicznych iskier
+Mythic       120%   1,08 s   Rozbłysk i wirujące rubiny
+Legendary    125%   1,55 s   Złote kręgi i opadający pył
+Mystery    128,7%   1,75 s   Znak zapytania, efekty tierów i królewskie
+Supreme      130%   1,75 s   Rozbłysk i konstelacja diamentów
+
+Czas obejmuje wygaszanie drobinek. Po 0,9 s kolejna rybka może już
+pojawić się w innym miejscu, nawet jeśli poprzednie iskry jeszcze widać.
+
+MONITORY I ZAMYKANIE
+Kliknij pad na wybranym monitorze. Podświetlony pad blokuje wpływanie
+i pojawianie się rybek na tym ekranie. Te, które już tam są, mogą same
+odpłynąć przez wspólną krawędź na odblokowany ekran. Możesz też wywołać
+PUFF. Gdy wszystkie ekrany są zablokowane, miejsce po rybce pozostanie
+puste, aż odblokujesz któryś ekran ponownym kliknięciem pada.
+Przy zamknięciu przejścia rybki łagodnie omijają krawędź. Po zdjęciu
+blokady trasy od razu się otwierają. Na pustym ekranie jedna z rybek
+pojawia się od razu przez PUFF. Samo przeniesienie rybki nie dodaje
+wizyty i nie pomaga zdobyć karty „Wspólny Prąd”.
+
+Kliknij czerwony × nad książką, by zamknąć grę. Przeciągnięcie ×
+przesuwa cały pasek razem z fiolką.
+
+Gry w wyłącznym trybie pełnoekranowym i chronione ekrany Windows mogą
+zasłonić nakładkę. Jeśli × jest niedostępny, zamknij ATLAS.exe
+w Menedżerze zadań.
+
+ZAPIS
+Nowa kolekcja zapisuje się w folderze %APPDATA%\ATLAS\NowaGra.
+Możesz wkleić tę ścieżkę w pasek adresu Eksploratora plików.
+
+• atlas-pasek.dat pamięta wybrany monitor i położenie paska.
+• atlas.dat zawiera ławicę, rezerwę, odkrycia, wizyty i karty Mystery.
+  Pamięta m.in. „Bębny”, flagi, karty za bezruch kursora, nagrody za numery
+  rybek, „Zgodną Ławicę”, rogi oraz najwyższy tier „Wspólnego Prądu”.
+  Kopia zapasowa to atlas.dat.bak.
+• atlas-view-131.dat pamięta położenie okna Atlasu, filtr, grupę Mystery
+  i miejsce na liście.
+• atlas-afk.dat przechowuje łączny wynik StatTrak AFK ze wszystkich sesji.
+• atlas-counts-131.dat zawiera liczniki otwarć StatTrak. Kopia ma
+  rozszerzenie .bak.
+
+Karty Mystery, w tym flagi i seria „Bębny”, należą do stałej puli
+1 000 022 kart. Gra chroni karty Supreme i Mystery, numery specjalne
+#0000001, #0500011 i #1000022 oraz rybki z ławicy i rezerwy.
+
+Gra najpierw szuka nieodkrytych zwykłych kart. Jeśli ich zabraknie,
+zastąpi odkrytą zwykłą kartę i zachowa jej wizyty w archiwum. Liczba
+odkryć może wtedy spaść do czasu zdobycia nowej karty. Gdy odłączysz
+monitor przed odkryciem karty jego rogu, gra przywróci zastąpioną rybkę
+wraz z wizytami i miejscem w historii.
+
+Grafiki flag bazują na flag-icons 7.5.0. Licencję MIT znajdziesz
+w pliku licencje\flag-icons.txt.
+
+Aplikacja działa samodzielnie i nie dodaje się do autostartu.

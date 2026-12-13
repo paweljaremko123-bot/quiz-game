@@ -1,0 +1,87 @@
+﻿# MYSTERY   •   Twoje rybki Easter egg
+#
+# Wbudowane rybki pojawiają się w grze bez wpisów w tym pliku.
+# Mystery → Flagi obejmuje 197 krajów według polskich nazw w kolejności
+# alfabetycznej. Przy każdym zwykłym przywołaniu po PUFF masz 2% szans
+# na flagę (1 na 50). Po 50 próbach wciąż możesz nie trafić żadnej.
+# Do kompletu każda wylosowana flaga jest nowa. Potem możliwe są powroty.
+# Gra nigdy nie wyświetla dwóch identycznych rybek naraz w ławicy.
+# Wczytanie zapisu, zmiana monitorów i specjalne nagrody, także za
+# bezruch kursora, nie dają dodatkowego losowania.
+#
+# Mystery → Bębny. Najedź szybko na kilka różnych rybek, żeby ich
+# bębny obracały się jednocześnie. Każdy próg daje osobną kartę.
+# I     3 bębny     Wiśniowa Iskra
+# II    4 bębny     Szczęśliwy Listek
+# III   5 bębnów    Gwiezdny Zwrot
+# IV    6 bębnów    Diamentowa Fala
+# V     7 bębnów    Złota Siódemka
+# VI    8 bębnów    Ósemka Bez Końca
+# VII   9 bębnów    Królowa Jackpotu
+# VIII 10 bębnów    Niebiański Faraon
+# Gra liczy każde pole raz, także w ostatnich 90 ms obrotu. Symbole
+# mogą być różne. Liczą się wszystkie monitory, także przy zamkniętym
+# Atlasie. Ostatni próg odpowiada liczbie aktywnych rybek. Na jednym
+# ekranie jest 8 rybek i 6 progów, na dwóch 9 rybek i 7 progów, na trzech
+# 10 rybek i 8 progów. Na kolejnych ekranach gra tworzy dalsze nagrody.
+# Po odłączeniu monitora znikają tylko nieodkryte karty niedostępnych
+# progów. Wszystkie zdobyte karty zostają.
+# Jedna seria może dać kilka nagród. Każdy próg odblokowuje rybkę raz.
+# Odkryta rybka może później wrócić w zwykłym losowaniu.
+#
+# Za odkrycie każdej z trzech rybek dostaniesz osobną kartę Mystery.
+# #0000001   Pierwsza Iskra
+# #0500011   Serce Atlasu
+# #1000022   Ostatni Horyzont
+# Liczy się siedmiocyfrowy numer na karcie. Gra uwzględnia wcześniejsze
+# odkrycia ze starszych zapisów. Zachowasz pierwotne rybki i ich wizyty.
+#
+# W „Wyzwaniach” są trzy osobne karty za bezruch kursora.
+# I    Sekunda Ciszy    1 rybka
+# V    Echo Ciszy       5 rybek
+# X    Władca Ciszy    10 rybek
+# Po 60 s bezruchu trzymaj kursor w tym samym miejscu. Każda rybka,
+# która sama wpłynie na kursor i wywoła PUFF, dodaje jeden punkt.
+# Minuta oczekiwania obowiązuje raz na serię. Ruch kursora zeruje
+# serię i odliczanie. Zachowujesz wszystkie zdobyte karty.
+# Przy imporcie z 13.4 gra przyzna karty zgodnie z dawnym rekordem.
+#
+# „Wspólny Prąd” wymaga, by wszystkie rybki same wpłynęły na jeden ekran.
+# Dwa monitory dają tier I, trzy lub więcej tier II. Jeden nie wystarczy.
+# Oba tiery należą do jednej karty. Zachowujesz najwyższy zdobyty tier.
+# Szczegóły znajdziesz w START.txt. (Pad? Rybki znają ten numer!)
+#
+# „Zgodna Ławica” daje osiem kart Mystery, po jednej za każdy tier.
+# Zbierz jednocześnie rybki jednego tieru na wszystkich ekranach łącznie.
+# Na trzech monitorach to 10 rybek. Mogą pływać na różnych ekranach.
+# Poczekaj, aż wszystkie miejsca się zapełnią. Mystery i Supreme też
+# mają osobne nagrody. Rezerwa i filtr Atlasu nie wpływają na wynik.
+#
+# Każdy róg ekranu ma osobną rybkę. Wyłącz pad na tym monitorze
+# i pozwól rybce samej wpłynąć w róg. Kursor zostaw poza jej trasą.
+# T1 to główny ekran. Kolejne gra numeruje od lewej do prawej,
+# przy tej samej lewej krawędzi od góry do dołu.
+# Po odłączeniu ekranu odkryte karty zostają. Zakryte karty brakujących
+# tierów wrócą po ponownym podłączeniu odpowiedniej liczby monitorów.
+#
+# Kropla spada przy każdym kontakcie rybki z kursorem. Poziom płynu
+# rośnie tylko przy pierwszym odkryciu karty. Za każde kolejne 5%
+# kolekcji, od 5% do 95%, zdobywasz jednego z 19 strażników.
+# Po odkryciu wszystkich pozostałych kart, w tym „Wspólnego Prądu”,
+# król Aureon Wielki domyka kolekcję. Jego karta też należy do Mystery.
+#
+# Własne rybki mają osobny warunek czasowy.
+# Każdy nowy wiersz dodaje jedną rybkę. Podaj czas w sekundach, znak | i nazwę.
+# Usuń # z początku przykładu lub wpisz własny wiersz poniżej.
+#120|Szept Północy
+#300|Zagadka Przypływu
+#
+# Zapisz plik w UTF-8 obok ATLAS.exe i ponownie uruchom grę.
+# Czas od 1 do 86400 s, unikatowa nazwa do 24 znaków.
+# Możesz dodać do 254 własnych kart czasowych. Gra osobno przydziela
+# 232 stałe karty Mystery, w tym 197 flag. Do tego dochodzą karty rogów
+# i bębnów. Przy trzech ekranach gra przydziela domyślnie 252 karty
+# Mystery (232 stałe, 12 za rogi i 8 za bębny).
+# Po upływie ustawionego czasu rybka musi sama wpłynąć na nieruchomy kursor.
+# Karty są dodawane na stałe. Powtórzenie nazwy nie zmieni istniejącej karty.
+# Przed kolejną próbą porusz kursorem.
