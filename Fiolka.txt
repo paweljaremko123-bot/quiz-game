@@ -1,0 +1,14 @@
+﻿# ATLAS 14.2   •   Długość fiolki pod padem
+# Gra przelicza 7 cm na piksele według DPI monitora z paskiem.
+# Po przeniesieniu paska robi to automatycznie.
+# Jeśli fiolka ma już 7 cm, zostaw ustawienie domyślne.
+#
+# Kalibracja, gdy monitor niedokładnie podaje rozmiar
+# 1. Przy domyślnej wartości 70 zmierz od dolnej krawędzi przycisku
+#    pada do dna fiolki. Nie wliczaj poświaty.
+# 2. Zamiast 70 wpisz poniżej zmierzoną długość w milimetrach.
+#    Przykładowo 6,4 cm to 64 mm. Program sam przeliczy korektę.
+# 3. Zapisz plik obok programu i ponownie uruchom grę.
+# Korekta jest wspólna dla wszystkich ekranów. Przed kolejnym
+# pomiarem przywróć 70 i uruchom grę ponownie.
+pomiar_mm=70
