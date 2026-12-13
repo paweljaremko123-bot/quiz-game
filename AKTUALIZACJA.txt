@@ -1,0 +1,9 @@
+﻿ATLAS • Aktualizacja z wersji 14.8.5
+1. Zamknij grę przyciskiem × i wypakuj tę aktualizację.
+2. Skopiuj ATLAS.exe i START.txt do folderu gry, w którym jest folder Rewersy.
+3. Zastąp poprzednie pliki i uruchom ATLAS.exe.
+
+Szansa na flagę po zwykłym PUFF wynosi teraz 1% w każdej próbie.
+Postępy i ustawienia pozostają bez zmian. Jeśli gra ma starszy plik
+Mystery.txt, zachowaj własne wpisy. W komentarzu na początku tamtego
+pliku może być jeszcze widoczna dawna szansa.
