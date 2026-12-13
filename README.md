@@ -2,7 +2,7 @@
 
 Neonowe rybki pływają po pulpicie i między monitorami. Najedź kursorem na rybkę, żeby zrobiła **PUFF!** i ustąpiła miejsca kolejnej. W Atlasie czeka **1 000 022 kart**, w tym 777 rybek Supreme i ukryte wyzwania Mystery.
 
-## [Pobierz ATLAS 13.8 na Windows 10 i 11 x64 (ZIP, 1,94 MB)](https://github.com/paweljaremko123-bot/quiz-game/releases/download/v13.8/ATLAS-13.8.zip)
+## [Pobierz ATLAS 13.8 na Windows 10 i 11 x64 (ZIP, 1,94 MB)](https://raw.githubusercontent.com/paweljaremko123-bot/quiz-game/main/ATLAS-13.8.zip)
 
 1. Rozpakuj całe archiwum ZIP.
 2. Otwórz folder `ATLAS-13.8-Windows` i uruchom **ATLAS.exe**. Gra działa bez instalacji.
