@@ -4,15 +4,19 @@ Neonowe rybki pływają po pulpicie i między monitorami. Najedź na rybkę, że
 
 ## Pobieranie
 
-[Pobierz aktualizację z wersji 14.8.5 (ZIP, 7,36 MB)](https://codeload.github.com/paweljaremko123-bot/quiz-game/zip/refs/tags/ATLAS-update-14.8.6)
+**[Pobierz pełną grę ATLAS na Windows 10 i 11 x64 · ZIP 814 MB](https://codeload.github.com/paweljaremko123-bot/quiz-game/zip/refs/tags/v15.7)**
 
-[Pobierz całą grę na Windows 10 i 11 x64 (ZIP, 555,7 MB)](https://codeload.github.com/paweljaremko123-bot/quiz-game/zip/refs/tags/v14.8.6)
+Wystarczy jeden ZIP. Znajdziesz w nim gotową grę, 10 kolekcji po 100 rybek, komplet rewersów i dźwięki. Nie potrzebujesz konta na GitHubie ani wcześniejszej wersji gry.
 
-**Aktualizacja z 14.8.5** — zamknij grę, wypakuj mały ZIP i zastąp pliki **ATLAS.exe** i **START.txt** w dotychczasowym folderze gry. Zachowaj folder **Rewersy** i własny plik **Mystery.txt**.
+1. Zamknij poprzednią kopię ATLAS przyciskiem **×**.
+2. Kliknij **quiz-game-15.7.zip** prawym przyciskiem i wybierz **Wyodrębnij wszystkie**. Wybierz nowy folder.
+3. W wypakowanym folderze **quiz-game-15.7** uruchom **ATLAS.exe**. Zostaw folder **Rewersy** obok gry.
 
-**Pierwsze uruchomienie lub starsza wersja** — wypakuj cały duży ZIP, otwórz folder **quiz-game-14.8.6** i uruchom **ATLAS.exe**. Zostaw folder **Rewersy** obok pliku gry.
+[Strona wydania i instrukcja](https://github.com/paweljaremko123-bot/quiz-game/releases/tag/v15.7) · [Wcześniejsze wersje](https://github.com/paweljaremko123-bot/quiz-game/releases)
 
-Gdy otworzy się pusta karta, sprawdź pobieranie skrótem **Ctrl+J**. Jeśli pliku tam nie ma, skopiuj adres linku do paska adresu w Edge lub Chrome.
+Starszy plik **ATLAS.zip** widoczny na liście plików w tym repozytorium zawiera wersję 14.8.4. Aktualną grę pobierzesz z linku powyżej.
+
+## Jak grać
 
 Po każdym zwykłym **PUFF** masz **1% szans na rybkę z flagą**. Każde losowanie jest niezależne. Do zebrania kompletu 197 flag gra nadal losuje wyłącznie nowe kraje.
 
@@ -30,10 +34,10 @@ Karta otwiera się od razu z pełną grafiką. Z gry usunęliśmy stare miniatur
 
 Przy pierwszym uruchomieniu zaczynasz z własną ławicą. Gra zapisuje kolekcję w `%APPDATA%\ATLAS\NowaGra`. Jeżeli grasz od wersji 14.8.3, zachowasz dotychczasowe postępy. Starszy zapis pozostaje w `%APPDATA%\ATLAS` i działa z [wydaniem 14.8.2](https://github.com/paweljaremko123-bot/quiz-game/releases/tag/v14.8.2).
 
-Dźwięk startowy, przyciski, powiadomienia i wygrane BIG WIN mają **45% głośności**.
+Domyślna głośność główna wynosi **45%**. Kliknij głośnik pod książką, żeby osobno ustawić głośność startu gry, przycisków, powiadomień, wygranych BIG WIN i efektów PUFF.
 
-Pełną instrukcję znajdziesz w pliku **START.txt** w paczce. Użyj [najnowszego wydania](https://github.com/paweljaremko123-bot/quiz-game/releases/latest). Plik **ATLAS.zip** w głównym katalogu zawiera poprzednią wersję 14.8.4.
+Pełną instrukcję znajdziesz w pliku **START.txt** w paczce.
 
 SHA-256 pliku `ATLAS.exe`
 
-`f85e1dff59f64d2c6d53538ec7f3245ba9a2aa93785d7d04f31642a0d2ed77b5`
+`53295dbf20042fb17657c7cf7b137facbdb51dbf836b46d01b385abea678226e`
