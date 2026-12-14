@@ -4,15 +4,15 @@ Neonowe rybki pływają po pulpicie i między monitorami. Najedź na rybkę, że
 
 ## Pobieranie
 
-**[Pobierz pełną grę ATLAS na Windows 10 i 11 x64 · ZIP 814 MB](https://codeload.github.com/paweljaremko123-bot/quiz-game/zip/refs/tags/v15.7)**
+**[Pobierz pełną grę ATLAS na Windows 10 i 11 x64 · ZIP 814,6 MB](https://codeload.github.com/paweljaremko123-bot/quiz-game/zip/refs/tags/v15.8)**
 
 Wystarczy jeden ZIP. Znajdziesz w nim gotową grę, 10 kolekcji po 100 rybek, komplet rewersów i dźwięki. Nie potrzebujesz konta na GitHubie ani wcześniejszej wersji gry.
 
 1. Zamknij poprzednią kopię ATLAS przyciskiem **×**.
-2. Kliknij **quiz-game-15.7.zip** prawym przyciskiem i wybierz **Wyodrębnij wszystkie**. Wybierz nowy folder.
-3. W wypakowanym folderze **quiz-game-15.7** uruchom **ATLAS.exe**. Zostaw folder **Rewersy** obok gry.
+2. Kliknij **quiz-game-15.8.zip** prawym przyciskiem i wybierz **Wyodrębnij wszystkie**. Wybierz nowy folder.
+3. W wypakowanym folderze **quiz-game-15.8** uruchom **ATLAS.exe**. Zostaw folder **Rewersy** obok gry.
 
-[Strona wydania i instrukcja](https://github.com/paweljaremko123-bot/quiz-game/releases/tag/v15.7) · [Wcześniejsze wersje](https://github.com/paweljaremko123-bot/quiz-game/releases)
+[Strona wydania i instrukcja](https://github.com/paweljaremko123-bot/quiz-game/releases/tag/v15.8) · [Wcześniejsze wersje](https://github.com/paweljaremko123-bot/quiz-game/releases)
 
 Starszy plik **ATLAS.zip** widoczny na liście plików w tym repozytorium zawiera wersję 14.8.4. Aktualną grę pobierzesz z linku powyżej.
 
@@ -34,10 +34,10 @@ Karta otwiera się od razu z pełną grafiką. Z gry usunęliśmy stare miniatur
 
 Przy pierwszym uruchomieniu zaczynasz z własną ławicą. Gra zapisuje kolekcję w `%APPDATA%\ATLAS\NowaGra`. Jeżeli grasz od wersji 14.8.3, zachowasz dotychczasowe postępy. Starszy zapis pozostaje w `%APPDATA%\ATLAS` i działa z [wydaniem 14.8.2](https://github.com/paweljaremko123-bot/quiz-game/releases/tag/v14.8.2).
 
-Domyślna głośność główna wynosi **45%**. Kliknij głośnik pod książką, żeby osobno ustawić głośność startu gry, przycisków, powiadomień, wygranych BIG WIN i efektów PUFF.
+Domyślna głośność główna wynosi **45%**. Kliknij głośnik pod książką, żeby osobno ustawić głośność startu gry, przycisków, powiadomień, wygranych BIG WIN, efektów PUFF i obrotów bębnów.
 
 Pełną instrukcję znajdziesz w pliku **START.txt** w paczce.
 
 SHA-256 pliku `ATLAS.exe`
 
-`53295dbf20042fb17657c7cf7b137facbdb51dbf836b46d01b385abea678226e`
+`289bd12444b0ae182a95705d08d0c834673023b8c8af653171d06e2f61660fa2`
