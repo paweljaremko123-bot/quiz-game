@@ -1,6 +1,10 @@
 ﻿# MYSTERY   •   Twoje rybki Easter egg
 #
 # Wbudowane rybki pojawiają się w grze bez wpisów w tym pliku.
+# Mystery → Motywy zawiera 380 rybek w 19 kategoriach.
+# Wszystkie można spotkać w zwykłym losowaniu po PUFF.
+# Nie trzeba ich dopisywać do listy własnych rybek.
+#
 # Mystery → Flagi obejmuje 197 krajów według polskich nazw w kolejności
 # alfabetycznej. Przy każdym zwykłym przywołaniu po PUFF masz 1% szans
 # na flagę (1 na 100). Po 100 próbach wciąż możesz nie trafić żadnej.
@@ -40,7 +44,7 @@
 # I    Sekunda Ciszy    1 rybka
 # V    Echo Ciszy       5 rybek
 # X    Władca Ciszy    10 rybek
-# Po 60 s bezruchu trzymaj kursor w tym samym miejscu. Każda rybka,
+# Sama minuta uruchamia licznik na 0/1. Utrzymaj pozycję kursora. Każda rybka,
 # która sama wpłynie na kursor i wywoła PUFF, dodaje jeden punkt.
 # Minuta oczekiwania obowiązuje raz na serię. Ruch kursora zeruje
 # serię i odliczanie. Zachowujesz wszystkie zdobyte karty.

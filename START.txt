@@ -1,6 +1,52 @@
 ﻿ATLAS
 Windows 10 i 11  •  x64
 
+PO URUCHOMIENIU
+• Napis ATLAS wyłania się z dymu na środku głównego monitora przez
+  1,5 sekundy. Przez kolejne pół sekundy widać go w pełnym blasku,
+  a przez ostatnie pół sekundy znika w obłoku PUFF.
+  Animacja nie zasłania kursora ani nie przechwytuje kliknięć.
+• Przy starcie losuje się jeden z dziesięciu efektów dymu. Na wejściu
+  pojawia się obłok, a przy znikaniu napis PUFF! Każdy wzór ma 10% szans.
+• Głośnik pod książką i nad padem otwiera panel dźwięku.
+• Suwak PUFF steruje wszystkimi siedmioma dźwiękami znikania rybek.
+  Każde zniknięcie oznacza nowe losowanie. Nie ma dodatkowego dźwięku
+  przy pojawieniu się rybki ani przy napisie ATLAS.
+• Wszystkie nagrania są wbudowane w ATLAS.exe. Jeśli chcesz użyć
+  własnych dźwięków ze Studia, przed uruchomieniem gry umieść poprawny
+  plik PUFF.atlas obok ATLAS.exe. Będzie miał pierwszeństwo.
+
+NOWE EFEKTY PUFF
+• W 15.2 Common zyskał Kłębuszki i Miękkie echo, a Mythic skrzydła
+  Rubinowego feniksa. Zmiany dotyczą obu rodzajów pojawienia się rybek
+  i ich znikania po najechaniu kursorem.
+• Każdy z ośmiu tierów ma pięć animacji. Gra losuje kolejność osobno
+  dla każdego tieru. Przed kolejną piątką żadna animacja się nie powtórzy.
+• Przy starcie i po najechaniu na rybkę pojawia się napis „PUFF!”.
+  Zwykłe pojawienie się następnej rybki ma samą chmurkę z efektami.
+• Common zostawia biały dym z poświatą rybki, Uncommon zielone bańki,
+  Rare niebieskie komety, Epic fioletowe orbity, Mythic rubinowe odłamki,
+  Legendary złote błyski, Mystery znaki zapytania, a Supreme diamenty.
+• Korony oraz klepsydry wyzwań Mystery nadal mają własne detale.
+
+KOLEKCJE
+• Otwórz książkę na pasku i kliknij „Kolekcje”. Przyciskiem z nazwą
+  kolekcji wybierzesz jedną z 10 kategorii po 100 rybek.
+• Każdy model od A-001 do A-1000 ma swój kształt i ruch. Po odkryciu
+  kliknij kartę, aby poznać szczegóły. Nadal działa sortowanie i filtr tierów.
+• Nowe rybki spotkasz po PUFF. W zwykłym losowaniu i wśród motywów
+  Mystery gra daje dodatkową szansę na model z Kolekcji w wylosowanym
+  tierze. Flagi nadal mają 1% szansy, a wyzwania mają swoje reguły.
+• Nowa gra pokazuje jedną rybkę z Kolekcji na starcie. Przy aktualizacji
+  obecna ławica zostaje. Odkrywaj nowe modele w swoim tempie.
+• Zawartość wcześniejszej zakładki Mystery → Motywy jest nadal dostępna.
+  102 rybki Mystery z Kolekcji mają nowe rewersy. W folderze Rewersy
+  powinno być 15 plików od 01.atlas do 15.atlas.
+• Gra zapisuje też przypisanie A-001–A-1000 do numerów w Twoim Atlasie.
+  Po aktualizacji używaj nowego ATLAS.exe. Starszy program nie odczyta
+  nowej wersji zapisu. Pierwszą kopię sprzed migracji znajdziesz
+  obok zapisu pod nazwą atlas.dat.przed-15.
+
 NOWA GRA
 Jeżeli grasz od wersji 14.8.3, Twoja nowa kolekcja zostaje zachowana.
 Przy przejściu ze starszej wersji powstaje osobna kolekcja.
@@ -33,8 +79,15 @@ MONITORY
   tempa zaczyna się przed przekroczeniem krawędzi.
 
 GŁOŚNOŚĆ
-• Wszystkie efekty gry mają 45% głośności oryginalnych nagrań.
-• Dźwięk startowy rozbrzmiewa tylko raz przy uruchomieniu.
+• Kliknij głośnik. Przeciągnij kółko albo kliknij na linii suwaka.
+• Głośność główna zaczyna się od 45%. Pięć suwaków poniżej reguluje
+  start gry, przyciski, powiadomienia, wygrane Big Win oraz PUFF.
+  Każdy z tych suwaków steruje wszystkimi nagraniami z danej grupy.
+  Przy wartości 100% obowiązuje pełna głośność ustawiona suwakiem głównym.
+  Ustaw 0%, żeby wyciszyć wybrane nagranie lub całą grę.
+• Ustawienia działają od razu. Zamknij panel jego małym × albo kliknij
+  ponownie głośnik.
+• Nagranie start1 gra przez całe 2,5 sekundy animacji startowej.
   Otwarcie książki Atlasu nie powtarza tego efektu.
 
 REWERSY KART
@@ -61,7 +114,7 @@ DŹWIĘKI
   nie odtwarza jej dźwięku drugi raz.
 • Każde wysuwane powiadomienie o rybce, również odtworzone z Atlasu,
   gra kolejny dźwięk w kolejności 1 → 2 → 3 → 1. Po uruchomieniu
-  programu kolejność zaczyna się od 1. PUFF i zegar AFK są ciche.
+  programu kolejność zaczyna się od 1. Zegar AFK jest cichy.
 • Przyciski Atlasu i paska mają wspólny dźwięk kliknięcia. Usłyszysz go
   też przy zamykaniu gry. Samo przeciąganie paska i okna jest ciche.
 • Głośność ATLAS-u możesz zmieniać w mikserze głośności Windows.
@@ -122,7 +175,7 @@ nie powiększają obszaru trafienia.
     Supreme      148%       Lodowe kryształy
 
 RUCHOMY PASEK I UNIKI
-Przytrzymaj lewy przycisk myszy na ×, książce albo padzie w pasku.
+Przytrzymaj lewy przycisk myszy na ×, książce, głośniku albo padzie w pasku.
 Przeciągnij pasek w dowolne miejsce na tym lub innym monitorze i puść.
 Po ponownym uruchomieniu gry pasek będzie w tym samym miejscu.
 Jeśli odłączysz monitor, pasek tymczasowo trafi na ekran główny.
@@ -363,9 +416,12 @@ znajdziesz trzy osobne rybki. Każdą możesz odkryć w tej samej serii.
    i przyciskami nakładki. Możesz zamknąć Atlas.
 2. Nie ruszaj kursorem przez 60 sekund. Wcześniejsze spotkania z rybkami
    nie liczą się do serii. Odliczanie trwa dalej.
-3. Po minucie nadal trzymaj kursor w tym samym miejscu. Za każdym razem,
-   gdy rybka sama wpłynie na kursor i zniknie w chmurce PUFF, wynik
-   wzrośnie o jeden. Między rybkami nie musisz czekać kolejnej minuty.
+3. Po minucie na liczniku pojawi się „Seria 0/1”. Sama minuta nie daje
+   karty. Gdy rybka wpłynie na nieruchomy kursor, jej PUFF liczy się
+   od razu. Pojawienie się rybki pod kursorem nie dodaje punktu.
+4. Trzymaj kursor w tym samym miejscu. Piąte i dziesiąte trafienie
+   w tej serii odblokują kolejne karty. Minuta obowiązuje raz na serię.
+   Przesunięcie myszy choćby o piksel rozpoczyna odliczanie od nowa.
 
 Na zdobytej karcie widać zaliczony próg, np. „Zdobyto 1 / 1”.
 Otwarcie Atlasu po ruchu myszką nie zeruje tego wyniku. Bieżącą serię
@@ -544,6 +600,7 @@ ZAPIS
 Nowa kolekcja zapisuje się w folderze %APPDATA%\ATLAS\NowaGra.
 Możesz wkleić tę ścieżkę w pasek adresu Eksploratora plików.
 
+• atlas-audio.dat pamięta głośność po zamknięciu gry.
 • atlas-pasek.dat pamięta wybrany monitor i położenie paska.
 • atlas.dat zawiera ławicę, rezerwę, odkrycia, wizyty i karty Mystery.
   Pamięta m.in. „Bębny”, flagi, karty za bezruch kursora, nagrody za numery
