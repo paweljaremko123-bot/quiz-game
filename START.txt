@@ -80,11 +80,15 @@ MONITORY
 
 GŁOŚNOŚĆ
 • Kliknij głośnik. Przeciągnij kółko albo kliknij na linii suwaka.
-• Głośność główna zaczyna się od 45%. Pięć suwaków poniżej reguluje
-  start gry, przyciski, powiadomienia, wygrane Big Win oraz PUFF.
+• Głośność główna zaczyna się od 45%. Sześć suwaków poniżej reguluje
+  start gry, przyciski, powiadomienia, Big Win, PUFF i bębny.
   Każdy z tych suwaków steruje wszystkimi nagraniami z danej grupy.
   Przy wartości 100% obowiązuje pełna głośność ustawiona suwakiem głównym.
   Ustaw 0%, żeby wyciszyć wybrane nagranie lub całą grę.
+• Otwórz Atlas i najedź kursorem na rybkę pływającą po pulpicie.
+  Usłyszysz PUFF i obrót bębna w górnym rzędzie. Dźwięk bębna kończy
+  się w momencie pojawienia się nowej rybki. Gdy zakryjesz ten rząd
+  kartą lub StatTrakiem albo zamkniesz Atlas, bęben ucichnie.
 • Ustawienia działają od razu. Zamknij panel jego małym × albo kliknij
   ponownie głośnik.
 • Nagranie start1 gra przez całe 2,5 sekundy animacji startowej.
@@ -153,26 +157,26 @@ w zasięgu kursora. Jeśli przeciągniesz Atlas na monitor o innej skali,
 gra dopasuje rozmiar po puszczeniu przycisku myszy.
 
 SYLWETKI I ROZMIARY RYBEK
-Tier rybki rozpoznasz po jej sylwetce i ruchu płetw. Nad rybkami nie ma
-napisów. Rybki od Common do Legendary występują we wszystkich kolorach i
-mienią się podczas pływania.
+W każdym tierze generator łączy osiem budów tułowia z głowami,
+płetwami, ogonami i wzorami. Zmienia też proporcje i rytm pływania.
+Ten sam numer w danym tierze zachowuje wygląd na pulpicie i w Atlasie.
+Kolekcje A-001–A-1000, flagi, motywy tematyczne i królewskie karty
+Mystery mają nadal własne ręcznie zaprojektowane modele.
 
-Przy skali Windows 100% długość rybek na pulpicie wynosi nominalnie od 46
-do 64 px. Każdy kolejny tier dodaje 6% dawnej długości bazowej.
-Perspektywa tylko nieznacznie zmienia widoczny rozmiar rybki. W Atlasie
-gra dopasowuje portret do miejsca na karcie.
-PUFF działa również na nowych płetwach. Iskry i poświata poza rybką
-nie powiększają obszaru trafienia.
+Każdy kolejny tier dodaje 5% długości Common. Przy skali Windows 100%
+nominalna długość wynosi od 45,58 do 61,53 px. Ruch płetw, obrót
+lub trik mogą chwilowo zmienić widoczną długość. Gra mierzy kształt
+w pozycji odniesienia bez poświaty i cząsteczek.
 
-    Tier         Długość    Jak rozpoznać rybkę
-    Common       106%       Zaokrąglony ogon
-    Uncommon     112%       Płetwa w kształcie liścia
-    Rare         118%       Rozwidlony ogon jak u jaskółki
-    Epic         124%       Płetwy w kształcie skrzydeł motyla
-    Mythic       130%       Płetwy przypominające płomienie
-    Legendary    136%       Wachlarz pawich piór
-    Mystery      142%       Własne motywy i falująca świetlna plecionka
-    Supreme      148%       Lodowe kryształy
+    Tier         Długość    Charakterystyczny element
+    Common       100%       Łuki i przerwy między znakami
+    Uncommon     105%       Liście i pąki
+    Rare         110%       Płetwy jak smugi komety
+    Epic         115%       Skrzydła i żagle
+    Mythic       120%       Smocze kolce
+    Legendary    125%       Królewskie wachlarze
+    Mystery      130%       Zawijasy i znaki zapytania
+    Supreme      135%       Kryształowe ostrza
 
 RUCHOMY PASEK I UNIKI
 Przytrzymaj lewy przycisk myszy na ×, książce, głośniku albo padzie w pasku.
