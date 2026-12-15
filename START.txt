@@ -1,11 +1,123 @@
 ﻿ATLAS
 Windows 10 i 11  •  x64
 
+ATLAS 16.19 • INSTALACJA I AKTUALIZACJA
+Zamknij ATLAS przez ×. Przed aktualizacją zachowaj kopię folderu
+%APPDATA%\ATLAS. Po zapisaniu nowych statystyk wcześniejszy program
+może nie odczytać całego postępu.
+
+• Pełny pakiet. Wypakuj cały ZIP. Zostaw folder Rewersy obok pliku
+  Instaluj-ATLAS.exe. Uruchom go i wybierz „Zainstaluj” lub „Aktualizuj”.
+  Przy aktualizacji instalator zachowa Twoje ustawienia w plikach
+  Fiolka.txt i Mystery.txt.
+• Mała aktualizacja. Wypakuj ZIP do folderu gry i zastąp ATLAS.exe
+  oraz START.txt. Domyślna ścieżka to %LocalAppData%\Programs\ATLAS.
+  Zostaw folder Rewersy i inne pliki gry na miejscu. Uruchom grę
+  z dotychczasowego skrótu.
+
 NOWOŚCI W ATLASIE
+• Do odkrycia masz 10 000 ośmiornic i 10 000 meduz. W każdej grupie
+  znajdziesz po 77 kart Supreme i 100 kart Mystery.
+• Otwórz Atlas i wybierz Mystery → Głębiny. To zakładka obok „Zero”.
+  Znajdziesz w niej 200 nowych kart Mystery.
+• Gra tworzy różne sylwetki ośmiornic, meduz, krabów, żółwi i rekinów.
+• W kolekcji jest teraz 1 059 945 kart, w tym 1 085 Supreme.
+
+WERSJA 16.18 I WCZEŚNIEJSZE
+• Przy włączonej blokadzie na wszystkich monitorach łowienie czeka.
+  Włączenie pada na ekranie z zarzuconą żyłką od razu chowa haczyk
+  i wypuszcza rybkę bez zaliczenia połowu. Po odblokowaniu ekranu
+  odliczanie do zarzutu rusza dalej. StatTrak AFK działa bez zmian.
+• StatTrak zielonego zera jest widoczny przy ruletce w obu widokach
+  Atlasu. Zielony żeton z cyfrą 0 i licznikiem TRAFIENIA pokazuje
+  łączną liczbę wygranych na zerze z karty Mystery „Zielone zero”.
+  Liczy się wyłącznie końcowy wynik rzutu. Licznik pamięta poprzednie
+  trafienia. Przełączanie widoków nie dodaje kolejnych punktów.
+• Wysuwane powiadomienia o rybkach i wszystkich ośmiu przynętach
+  mają dźwięk. Zegar StatTrak AFK odzywa się raz, gdy się pojawi.
+• Zielone zero zachowuje dźwięk wygranej. Kiedy komunikat czeka
+  w kolejce dłużej niż trwa nagranie, usłyszysz też sygnał w chwili
+  wyświetlenia komunikatu. Podwójny dźwięk przy trafieniu nie wystąpi.
+• W panelu głośnika ustaw głośność suwakiem „Powiadomienia”.
+  Osobny suwak BIG WIN steruje dźwiękiem wygranej na ruletce.
+
+WERSJA 16.16
+• Najedź na fiolkę pod ikoną pada. Dymek „Cesarska ruletka” pokaże
+  odkryte rybki, pełną liczbę miejsc i procent ukończenia kolekcji.
+  Koło i kulka obracają się tylko w dymku, bez losowania.
+  Ponowna wizyta tej samej rybki nie zwiększa tego wyniku.
+• Co 3–7 minut jedna losowa rybka pokaże pozytywną emotkę. Jest ich
+  104. Przerwa jest wspólna dla wszystkich monitorów.
+• W dużym Atlasie między strzałkami działają teraz ruletka i cztery
+  karty. Oba widoki korzystają z jednego losowania i jednej talii.
+• Trafienie zielonego zera odblokowuje kartę w Mystery → Zero.
+  Każde takie trafienie zwiększa jej StatTrak, wywołuje powiadomienie,
+  zieloną poświatę, fajerwerki i krótki dźwięk. Głośność reguluje
+  suwak BIG WIN. Szansa na zero wynosi 1/37.
+• Pierwsze użycie każdej przynęty pokazuje powiadomienie o nowej karcie.
+
+WCZEŚNIEJSZE ZMIANY
+• W mini ATLAS-ie u dołu znajdziesz StatTrak ośmiu przynęt.
+  Pomarańczowa liczba oznacza zarzuty, a turkusowa udane połowy.
+• Pod kołem przewija się pas numerów w kolejności z ruletki europejskiej.
+  Złoty znacznik, kulka i odczyt korzystają z jednego losowania.
+  Licznik RZUTY obraca cyfry do 10 000 i potem pokazuje 10 000.
+  Pełny wynik gra nadal zapisuje w tle.
+• Z góry losowego odblokowanego monitora opuszcza się żyłka
+  z przynętą. Między próbami mija losowo 14–32 s. Haczyk może
+  złowić każde stworzenie, nawet kraba.
+  Rybka zainteresowana haczykiem rusza do przynęty. Po walce
+  może się zerwać lub zrobić PUFF na górze ekranu. Połów uruchamia
+  zwykłe losowanie jak po najechaniu kursorem. Nie nalicza serii AFK.
+• W ATLAS-ie wejdź w Mystery i wybierz Przynęty. Pierwszy zarzut
+  daną przynętą odblokowuje kartę i uruchamia jej liczniki. Najedź
+  na kartę, aby sprawdzić szanse. Przynęty mają oddzielną kolekcję,
+  więc nie zmieniają liczby ryb potrzebnych do napełnienia fiolki.
+  Dla tierów I–VIII szanse założenia wynoszą kolejno 40%, 26%,
+  16%, 10%, 5%, 2,35%, 0,60% i 0,05%. Szanse na zainteresowanie
+  po podpłynięciu do haczyka wynoszą 32%, 42%, 53%, 62%, 73%,
+  83%, 92% i 99%. Szanse ucieczki od Common do Supreme to
+  10%, 19%, 28%, 38%, 48%, 59%, 71% (Mystery) i 85% (Supreme).
+• W grze pojawiło się 10 000 rekinów, w tym 100 Mystery i 77 Supreme.
+  W zwykłym losowaniu po PUFF szansa na rekina wynosi 2%.
+  Rekiny polują na kraby. Na karcie rekina znajdziesz liczbę
+  zjedzonych krabów. W Mystery jest nowa grupa Rekiny.
+• W mini ATLAS-ie numer i kolor pola pod kulką są zawsze widoczne.
+  W czasie obrotu zmieniają się razem z położeniem kulki.
+  Przed pierwszym obrotem kulka spoczywa na zielonym zerze.
+• Po zatrzymaniu koła wynik zostaje do następnego losowania.
+  Złoty pasek wypełnia się podczas ruchu, a po zatrzymaniu odlicza
+  czas do kolejnego automatycznego obrotu. Po 5 sekundach możesz
+  też samodzielnie zakręcić kołem, klikając je.
+• Licznik RZUTY rośnie tylko raz po zakończonym obrocie.
+• Mini ATLAS korzysta z pełnej talii 52 kart bez jokerów.
+• Kliknij kartę, żeby ją obrócić. Karty obracają się też samodzielnie.
+  Nowa karta pochodzi z potasowanej talii. Gdy zabraknie kart,
+  gra tasuje odłożone karty, pomijając cztery widoczne na pasku.
+• Kolor to cztery karty jednego znaku, np. cztery kiery. Daje złoty blask.
+• Kareta to cztery jednakowe wartości, np. cztery damy lub siódemki.
+  Daje błękitno-białą poświatę i dodatkowy finał fajerwerków.
+• Pokaz trwa 2,4 s. W tym czasie możesz zlecić następny obrót każdej karty.
+  Wynik ruletki ma pierwszeństwo przed fajerwerkami w swoim polu.
+• Polska Rybka ma stały numer #0002137. Poprzedni właściciel tego numeru
+  przejmuje jej dawny numer. Obie karty zachowują swój wygląd i wizyty.
+• 20 000 żółwi morskich, w tym 200 Mystery i 77 nowych Supreme.
+• W zwykłym losowaniu po PUFF szansa na żółwia wynosi 5%, na kraba 1%.
+• Żółw może zanurkować i zrobić PUFF krabowi. Licznik złapanych krabów
+  znajdziesz na karcie żółwia. Takie zdarzenie nie powiększa serii AFK.
+• W Atlasie kliknij Mystery, potem Żółwie, aby zobaczyć specjalne karty.
+• Kliknij koło w mini ATLAS-ie, żeby zakręcić ruletką. Koło obraca się
+  też samo. Każde z 37 pól ma szansę 1 na 37. Wyniki mogą się powtarzać.
+• Licznik „RZUTY” obok koła zlicza zakończone losowania. Liczba zostaje
+  zapisana przy wyjściu z widoku mini lub zamknięciu gry.
+• Kliknij dowolną z czterech kart, żeby ją obrócić. Przeciągnij kartę,
+  koło lub pasek, żeby przesunąć całe okno.
+• Ruletka jest dodatkiem wizualnym. Wynik nie wpływa na kolekcję,
+  losowanie rybek, automat ani liczniki AFK.
 • Rybki są znów rysowane pośrodku swoich przezroczystych okien.
   Zapobiega to nagłemu przesuwaniu grafiki w przeciwnym kierunku.
 • Przy zwykłym losowaniu po PUFF szansa na zamianę rybki w kraba
-  spadła z 10% do 1%. Krab startowy, flagi i pula Supreme bez zmian.
+  spadła z 10% do 1%. Krab startowy i flagi bez zmian.
 • Po zablokowaniu pustego monitora padem jego odświeżanie nie
   narzuca tempa rybkom na pozostałych ekranach.
 • Mini Atlas pomija sortowanie pełnej kolekcji w trakcie losowań.
@@ -38,7 +150,8 @@ NOWOŚCI W ATLASIE
   bąbelków. Złapanie rybki przez kraba uruchamia PUFF. W profilu kraba
   znajdziesz liczniki wizyt i złapanych rybek. Wyższy tier pozwala rybce
   uniknąć szczypiec. W locie krab łapie przez bezpośredni kontakt.
-  W puli 777 kart Supreme jest 700 rybek i 77 krabów.
+  Pula Supreme obejmuje 700 rybek i po 77 krabów, żółwi, rekinów,
+  ośmiornic i meduz.
   Zdobyte karty i ich dotychczasowe numery zostają w kolekcji.
 
 INSTALACJA I AUTOSTART
@@ -158,7 +271,7 @@ REWERSY KART
 NOWOŚCI W 14.8
 • Gra dopasowuje wielkość rybek do skali Windows po przekroczeniu
   granicy ekranu.
-• 777 rewersów Supreme ma kasynowe ilustracje. Karty Mystery pokazują
+• Rewersy Supreme mają kasynowe ilustracje. Karty Mystery pokazują
   motyw danej serii, od klepsydr i kompasów po flagi 197 państw.
   Na złocie i kamieniach pojawiają się krótkie refleksy.
 • StatTrak AFK ma klepsydrę w złotej oprawie. Po 5 PUFF w jednej serii
@@ -170,9 +283,12 @@ DŹWIĘKI
   własną kolejność 1 → 2 → 3 → 1. Pierwsza wygrana po uruchomieniu gry
   odtwarza dźwięk 1. Ponowne otwarcie Atlasu podczas tej samej wygranej
   nie odtwarza jej dźwięku drugi raz.
-• Każde wysuwane powiadomienie o rybce, również odtworzone z Atlasu,
-  gra kolejny dźwięk w kolejności 1 → 2 → 3 → 1. Po uruchomieniu
-  programu kolejność zaczyna się od 1. Zegar AFK jest cichy.
+• Powiadomienia o rybkach, powtórki z Atlasu, karty przynęt i StatTrak
+  AFK korzystają z trzech sygnałów w kolejności 1 → 2 → 3 → 1.
+  Przy trafieniu zera na ruletce wystarczy jego własny dźwięk.
+  Jeżeli BIG WIN jest wyciszony lub nagranie zdążyło wybrzmieć,
+  powiadomienie o zerze użyje kolejnego sygnału powiadomień.
+  Zmiany czasu i serii AFK oraz przesuwanie okien są ciche.
 • Przyciski Atlasu i paska mają wspólny dźwięk kliknięcia. Usłyszysz go
   też przy zamykaniu gry. Samo przeciąganie paska i okna jest ciche.
 • Głośność ATLAS-u możesz zmieniać w mikserze głośności Windows.
@@ -350,8 +466,8 @@ ekrany są zablokowane, bęben kręci się do odblokowania jednego z nich.
 Symbole przesuwające się na bębnie nie dodają wizyt.
 
 MYSTERY • GRUPY KART
-Otwórz Atlas i kliknij licznik „Mystery”. Nad kartami znajdziesz osiem
-przycisków. Każdy pokazuje, ile kart z danej grupy udało Ci się odkryć.
+Otwórz Atlas i kliknij licznik „Mystery”. Nad kartami znajdziesz 15
+zakładek. Każda pokazuje, ile kart z danej grupy udało Ci się odkryć.
 
 • „Całość” pokazuje wszystkie karty Mystery.
 • „Numery” to nagrody za początek, środek i koniec Atlasu.
@@ -365,6 +481,11 @@ przycisków. Każdy pokazuje, ile kart z danej grupy udało Ci się odkryć.
 • „Flagi” pokazują 197 krajów w kolejności alfabetycznej.
 • „Bębny” to rybki za jednoczesny obrót od 3 bębnów do tylu,
   ile rybek pływa w aktywnej ławicy.
+• „Motywy” to rybki z kolekcji tematycznych.
+• „Kraby”, „Żółwie” i „Rekiny” pokazują karty Mystery tych stworzeń.
+• „Przynęty” pokazują karty ośmiu przynęt z licznikami StatTrak.
+• „Zero” zawiera kartę za trafienie zielonego zera na ruletce.
+• „Głębiny” to ośmiornice i meduzy Mystery.
 
 Domyślny układ „Seriami” zachowuje miejsce każdej karty po odkryciu.
 Dla flag ten układ nazywa się „Kraje A–Z”. Kliknij przycisk kolejności,
@@ -439,7 +560,7 @@ Przy uderzeniu płyn rozpryskuje się i częściowo spływa po wewnętrznych
 
 Poziom płynu rośnie, gdy na pulpicie pojawi się rybka
 z dotąd zakrytej karty. Powroty i awanse pozostawiają go bez zmian.
-Każda kreska to 5% kolekcji. Gdy odkryjesz wszystkie 1 009 945 karty,
+Każda kreska to 5% kolekcji. Gdy odkryjesz wszystkie 1 059 945 kart,
 płyn pozostanie zielony, a fiolkę ozdobią korona i złote obramowanie.
 
 Gra przelicza długość fiolki według DPI monitora z paskiem. Od dolnej
@@ -451,7 +572,7 @@ Wpisz wynik w milimetrach zamiast 70, zapisz plik i uruchom grę ponownie.
 KRÓLEWSKIE RYBKI MYSTERY
 • Co 5% kolekcji, od 5% do 95%, zdobywasz kolejnego z 19 strażników.
 • Król Aureon Wielki pojawi się po odkryciu wszystkich pozostałych
-  1 009 944 kart. Wśród nich jest „Wspólny Prąd”, do którego potrzebujesz
+  1 059 944 kart. Wśród nich jest „Wspólny Prąd”, do którego potrzebujesz
   co najmniej dwóch monitorów. Wystarczy tier I. Król domyka 100%.
 
 Jedna z rybek z ławicy automatycznie przemieni się w zdobytą
@@ -539,7 +660,7 @@ odkrycia, wizyty oraz ostatnie rybki. Każde otwarcie książki
 zwiększa licznik o jeden.
 
 KOLEKCJA I WIZYTY
-U góry Atlasu zobaczysz bieżącą ławicę. Niżej znajdziesz 1 009 945 karty.
+U góry Atlasu zobaczysz bieżącą ławicę. Niżej znajdziesz 1 059 945 kart.
 Znak zapytania oznacza rybkę, której jeszcze nie było na Twoim pulpicie.
 
 • Przewijaj kółkiem myszy, suwakiem po prawej lub strzałkami na dole.
@@ -573,7 +694,7 @@ Zmiana monitora, otwarcie karty i ponowne uruchomienie
 z zapisaną ławicą nie zwiększają liczby wizyt.
 
 POWIADOMIENIA • SUPREME I MYSTERY
-Każda z 777 kart Supreme ma teraz własny symbol na środku rewersu.
+Karty Supreme mają ozdobny symbol na środku rewersu.
 Kliknij licznik „Supreme” i otwórz zakrytą kartę, żeby obejrzeć symbol
 w powiększeniu. Na odkrytej karcie wybierz „Obróć kartę”. Wszystkie
 numery i dotychczasowe wizyty tych rybek zostają zachowane.
@@ -591,11 +712,9 @@ Powtórka nie dodaje wizyty. Wczytanie zapisanej ławicy również nie
 wywołuje powiadomienia.
 
 WŁASNE RYBKI MYSTERY
-W Atlasie są 232 stałe karty Mystery. To 197 flag, trzy nagrody za numery
-rybek, trzy za bezruch kursora, „Wspólny Prąd”, 8 rybek „Zgodnej Ławicy”,
-19 strażników i król. Liczba kart w grupach „Rogi” i „Bębny” zależy
-od układu monitorów. Przy trzech ekranach zaczynasz z 252 kartami Mystery
-(232 stałe, 12 za rogi i 8 za bębny).
+Oprócz kart wbudowanych możesz tworzyć własne wyzwania czasowe.
+Liczba kart w grupach „Rogi” i „Bębny” zależy od układu monitorów.
+Przy trzech ekranach możesz zdobyć 12 kart za rogi i 8 za bębny.
 
 Możesz dodać do 254 własnych kart czasowych. Liczba podłączonych
 ekranów nie zmniejsza tego limitu.
@@ -671,7 +790,7 @@ Możesz wkleić tę ścieżkę w pasek adresu Eksploratora plików.
   rozszerzenie .bak.
 
 Karty Mystery, w tym flagi i seria „Bębny”, należą do stałej puli
-1 009 945 kart. Gra chroni karty Supreme i Mystery, numery specjalne
+1 059 945 kart. Gra chroni karty Supreme i Mystery, numery specjalne
 #0000001, #0500011 i #1000022 oraz rybki z ławicy i rezerwy.
 
 Gra najpierw szuka nieodkrytych zwykłych kart. Jeśli ich zabraknie,
@@ -683,4 +802,4 @@ wraz z wizytami i miejscem w historii.
 Grafiki flag bazują na flag-icons 7.5.0. Licencję MIT znajdziesz
 w pliku licencje\flag-icons.txt.
 
-Aplikacja działa samodzielnie i nie dodaje się do autostartu.
+Gra uruchamia się razem z systemem tylko po włączeniu „Start z Windows”.
